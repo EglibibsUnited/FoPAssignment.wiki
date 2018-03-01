@@ -1,0 +1,1 @@
+# Write Spot's character origins here
