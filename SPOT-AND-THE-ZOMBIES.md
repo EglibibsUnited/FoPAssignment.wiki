@@ -1,4 +1,4 @@
-# Write Spot's character origins here
+# Spot's character origins
 ***
 ## Spot was just an ordinary boy.
 But then some shit with zombies happened idk
